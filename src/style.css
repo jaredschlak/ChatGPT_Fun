@@ -1,0 +1,109 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #06070a;
+  color: #f0f4ff;
+}
+
+#app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+canvas {
+  display: block;
+}
+
+#hud {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1rem;
+  pointer-events: none;
+  z-index: 10;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+}
+
+#title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #ffd09a;
+}
+
+#score,
+#weapon {
+  margin-top: 0.3rem;
+  font-size: 1rem;
+}
+
+#help {
+  margin-top: 0.5rem;
+  opacity: 0.9;
+  font-size: 0.85rem;
+  color: #d4e2ff;
+}
+
+#crosshair {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: fit-content;
+  height: fit-content;
+  font-size: 1.8rem;
+  color: rgba(255, 255, 255, 0.8);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.9);
+  z-index: 11;
+  pointer-events: none;
+}
+
+#overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 1rem;
+  background: radial-gradient(circle at center, rgba(18, 21, 31, 0.5), rgba(2, 4, 8, 0.88));
+  z-index: 20;
+}
+
+#overlay h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  color: #ffcb8e;
+}
+
+#overlay p {
+  max-width: 560px;
+  line-height: 1.5;
+  color: #e2ecff;
+}
+
+#startButton {
+  margin-top: 0.8rem;
+  border: none;
+  border-radius: 12px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  color: #1a1208;
+  background: linear-gradient(145deg, #ffc983, #ff9f5f);
+  box-shadow: 0 10px 30px rgba(255, 155, 80, 0.35);
+}
+
+#startButton:hover {
+  filter: brightness(1.04);
+}
